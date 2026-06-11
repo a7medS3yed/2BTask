@@ -1,0 +1,6 @@
+@_2BTask_HostAddress = http://localhost:5031
+
+GET {{_2BTask_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
